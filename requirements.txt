@@ -1,0 +1,18 @@
+# requirements.txt
+
+# Core
+numpy
+
+# Computer Vision & Image Processing
+opencv-python
+scikit-image
+
+# Deep Learning & Object Detection
+# Instala o YOLOv8 e suas dependências (torch, torchvision, etc.)
+ultralytics
+
+# Perceptual Image Similarity Metric
+lpips
+
+# Model Loading (assumido para o detector de anomalia)
+scikit-learn
